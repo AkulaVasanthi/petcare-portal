@@ -1,0 +1,6 @@
+{
+  "name": "PetCare",
+  "description": "Comprehensive AI-powered PetCare Platform with veterinary consultation, breed identifier, marketplace, health tracking, emergency support, and multi-language features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
